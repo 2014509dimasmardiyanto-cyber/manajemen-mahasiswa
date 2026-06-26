@@ -1,0 +1,26 @@
+[
+    {
+        "nim": "24101144",
+        "nama": "Dimas Mardiyanto",
+        "jurusan": "Teknik Informatika",
+        "ipk": 4.0
+    },
+    {
+        "nim": "24101145",
+        "nama": "Dewi Kurnia",
+        "jurusan": "Ilmu Komputer",
+        "ipk": 4.0
+    },
+    {
+        "nim": "24101146",
+        "nama": "Bambang Pamungkas",
+        "jurusan": "Ilmu Komputer",
+        "ipk": 3.7
+    },
+    {
+        "nim": "24101147",
+        "nama": "Wiliam Pacheco",
+        "jurusan": "Teknik Informatika",
+        "ipk": 3.6
+    }
+]
